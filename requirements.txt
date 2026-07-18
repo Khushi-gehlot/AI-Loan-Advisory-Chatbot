@@ -1,0 +1,28 @@
+# --- Core RAG (Week 6-7: RAG with LangChain) ---
+# 0.3.27+ allows numpy 2, which is required for prebuilt Python 3.13 wheels.
+langchain>=0.3.27,<0.4
+langchain-community>=0.3.27,<0.4
+langchain-text-splitters>=0.3.9,<0.4
+langchain-huggingface>=0.1.2,<0.4
+
+# --- Embeddings run locally (privacy: data never leaves your machine) ---
+sentence-transformers>=3.3.1
+
+# --- Vector store ---
+faiss-cpu>=1.9.0.post1
+
+# numpy 2.1+ ships prebuilt wheels for Python 3.13 (avoids a source build)
+numpy>=2.1.0
+
+# --- Document loading ---
+pypdf>=5.1.0
+
+# --- Generate synthetic loan PDFs (project brief: simulate documents) ---
+fpdf2>=2.8.1
+
+# --- LLM: Mistral (free API) and Ollama both use plain HTTP ---
+requests>=2.32.3
+
+# --- Config + UI ---
+python-dotenv>=1.0.1
+streamlit>=1.40.1
