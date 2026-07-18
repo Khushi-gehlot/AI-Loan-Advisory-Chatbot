@@ -59,7 +59,7 @@ pip install -r requirements.txt
 ### 2. Configure the LLM
 
 ```bash
-cp .env.example .env        # Windows: copy .env.example .env
+create .env file
 ```
 
 Then edit `.env`:
